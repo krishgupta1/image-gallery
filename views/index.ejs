@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h1>📸 Image Gallery</h1>
+    <a href="/upload" class="btn">Upload New Image</a>
+
+    <div class="gallery">
+      <% if (images.length === 0) { %>
+        <p>No images uploaded yet.</p>
+      <% } %>
+      <% images.forEach(img => { %>
+        <img src="<%= img %>" alt="Gallery Image" />
+      <% }) %>
+    </div>
+  </body>
+</html>
